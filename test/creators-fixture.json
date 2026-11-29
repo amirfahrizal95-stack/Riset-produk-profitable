@@ -1,0 +1,571 @@
+{
+ "_note": "DATA FIKTIF untuk mode contoh & pengujian. Bukan akun nyata.",
+ "profiles": [
+  {
+   "full_name": "Rina (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Blogger",
+   "private": false,
+   "links": [],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_dapurbundarina",
+   "followers": 86400,
+   "biography": "Ibu 2 anak 👩‍🍳 Resep rumahan anti ribet tiap hari\nMasak praktis untuk ibu bekerja",
+   "recent_posts": [
+    {
+     "caption": "Resep ayam kecap 15 menit! #resep #masakrumahan",
+     "likes": 2520,
+     "comments": 163,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "resep",
+      "masakrumahan"
+     ]
+    },
+    {
+     "caption": "Menu seminggu budget 300rb, mau versi lengkapnya? #mealprep",
+     "likes": 3150,
+     "comments": 209,
+     "timestamp": "2026-11-25T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "mealprep"
+     ]
+    },
+    {
+     "caption": "Banyak yang nanya resep sambal ini 😍 #sambal",
+     "likes": 3780,
+     "comments": 256,
+     "timestamp": "2026-11-22T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "sambal"
+     ]
+    },
+    {
+     "caption": "Bekal anak sekolah anti bosan #bekalanak",
+     "likes": 2520,
+     "comments": 302,
+     "timestamp": "2026-11-19T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "bekalanak"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Dimas (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Fitness Trainer",
+   "private": false,
+   "links": [
+    "https://wa.me/6281200000000"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_fitwithdimas",
+   "followers": 152000,
+   "biography": "Personal trainer | Home workout tanpa alat 💪\nKontak endorse 👇",
+   "recent_posts": [
+    {
+     "caption": "Workout 10 menit bakar lemak perut #homeworkout",
+     "likes": 1550,
+     "comments": 112,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "homeworkout"
+     ]
+    },
+    {
+     "caption": "Defisit kalori itu bukan nyiksa diri #diet",
+     "likes": 1938,
+     "comments": 144,
+     "timestamp": "2026-11-26T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "diet"
+     ]
+    },
+    {
+     "caption": "Q&A: makan malam bikin gendut? #fitness",
+     "likes": 2326,
+     "comments": 176,
+     "timestamp": "2026-11-24T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "fitness"
+     ]
+    },
+    {
+     "caption": "Progress klien 3 bulan #transformation",
+     "likes": 1550,
+     "comments": 207,
+     "timestamp": "2026-11-22T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "transformation"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Ayu (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Personal Blog",
+   "private": false,
+   "links": [
+    "https://linktr.ee/contoh_financebyayu"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_financebyayu",
+   "followers": 41200,
+   "biography": "Ngobrolin keuangan anak muda 💸 budgeting, dana darurat, investasi pemula",
+   "recent_posts": [
+    {
+     "caption": "Cara bagi gaji 5 juta #budgeting #keuangan",
+     "likes": 684,
+     "comments": 82,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "budgeting",
+      "keuangan"
+     ]
+    },
+    {
+     "caption": "Reksadana vs deposito buat pemula #investasi",
+     "likes": 855,
+     "comments": 105,
+     "timestamp": "2026-11-25T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "investasi"
+     ]
+    },
+    {
+     "caption": "Dana darurat idealnya berapa? #danadarurat",
+     "likes": 1026,
+     "comments": 129,
+     "timestamp": "2026-11-22T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "danadarurat"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Sekar (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Blogger",
+   "private": false,
+   "links": [
+    "https://lynk.id/contoh_momlifesekar"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_momlifesekar",
+   "followers": 233000,
+   "biography": "Mama of 3 | Parenting tanpa teriak 🌷 Montessori di rumah",
+   "recent_posts": [
+    {
+     "caption": "Aktivitas montessori dari barang bekas #montessori #parenting",
+     "likes": 2720,
+     "comments": 189,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "montessori",
+      "parenting"
+     ]
+    },
+    {
+     "caption": "Saat anak tantrum di mall… #parenting",
+     "likes": 3400,
+     "comments": 243,
+     "timestamp": "2026-11-25T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "parenting"
+     ]
+    },
+    {
+     "caption": "MPASI hari ke-1 sampai 7 #mpasi",
+     "likes": 4080,
+     "comments": 297,
+     "timestamp": "2026-11-22T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "mpasi"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Raka (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Photographer",
+   "private": false,
+   "links": [
+    "https://gumroad.com/contoh_raka"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_presetbyraka",
+   "followers": 64000,
+   "biography": "Photographer 📸 Preset Lightroom & kelas editing 👇",
+   "recent_posts": [
+    {
+     "caption": "Before after edit #lightroom",
+     "likes": 1680,
+     "comments": 63,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "lightroom"
+     ]
+    },
+    {
+     "caption": "Tips foto golden hour #fotografi",
+     "likes": 2100,
+     "comments": 81,
+     "timestamp": "2026-11-25T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "fotografi"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Nadia (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Education",
+   "private": false,
+   "links": [
+    "https://s.id/contoh_nadia"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_englishwithnadia",
+   "followers": 128000,
+   "biography": "English teacher 🇬🇧 Daily speaking tips | IELTS 8.0",
+   "recent_posts": [
+    {
+     "caption": "Jangan bilang \"I am agree\"! #belajarbahasainggris #english",
+     "likes": 5840,
+     "comments": 476,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "belajarbahasainggris",
+      "english"
+     ]
+    },
+    {
+     "caption": "Speaking IELTS part 2 tips #ielts",
+     "likes": 7300,
+     "comments": 612,
+     "timestamp": "2026-11-27T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "ielts"
+     ]
+    },
+    {
+     "caption": "Kata yang sering salah ucap #english",
+     "likes": 8760,
+     "comments": 748,
+     "timestamp": "2026-11-26T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "english"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Putri (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Pet",
+   "private": false,
+   "links": [
+    "https://www.tiktok.com/@contoh_putri",
+    "https://shopee.co.id/contoh_putri"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_anabulnyaputri",
+   "followers": 57300,
+   "biography": "Mama dari 7 anabul 🐱 Tips rawat kucing untuk pemula",
+   "recent_posts": [
+    {
+     "caption": "Kucing muntah? jangan panik dulu #kucing #anabul",
+     "likes": 416,
+     "comments": 27,
+     "timestamp": "2026-10-20T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "kucing",
+      "anabul"
+     ]
+    },
+    {
+     "caption": "Grooming sendiri di rumah #catlover",
+     "likes": 520,
+     "comments": 34,
+     "timestamp": "2026-10-15T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "catlover"
+     ]
+    },
+    {
+     "caption": "Rekomendasi pasir kucing #kucing",
+     "likes": 624,
+     "comments": 42,
+     "timestamp": "2026-10-10T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "kucing"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Zahra (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Fashion Model",
+   "private": false,
+   "links": [
+    "https://beacons.ai/contoh_zahra"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_hijabstylezahra",
+   "followers": 312000,
+   "biography": "Modest fashion 🧕 OOTD harian & tutorial hijab",
+   "recent_posts": [
+    {
+     "caption": "Tutorial pashmina 1 menit #hijab #tutorialhijab",
+     "likes": 3136,
+     "comments": 84,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "hijab",
+      "tutorialhijab"
+     ]
+    },
+    {
+     "caption": "OOTD kondangan #ootd",
+     "likes": 3920,
+     "comments": 108,
+     "timestamp": "2026-11-26T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "ootd"
+     ]
+    },
+    {
+     "caption": "Mix and match 5 item #outfit",
+     "likes": 4704,
+     "comments": 132,
+     "timestamp": "2026-11-24T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "outfit"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Akun Privat (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "",
+   "private": true,
+   "links": [],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_privatekreator",
+   "followers": 45000,
+   "biography": "private",
+   "recent_posts": []
+  },
+  {
+   "full_name": "Kecil (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "",
+   "private": false,
+   "links": [],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_kecilnamunaktif",
+   "followers": 12500,
+   "biography": "Resep simpel anak kos",
+   "recent_posts": [
+    {
+     "caption": "Mie goreng kos #resep",
+     "likes": 640,
+     "comments": 28,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "resep"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Bima (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Public Figure",
+   "private": false,
+   "links": [],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_karierwithbima",
+   "followers": 98000,
+   "biography": "HR 10 tahun | Tips CV, interview & karier 🚀\nDM for collab",
+   "recent_posts": [
+    {
+     "caption": "3 kesalahan CV fresh graduate #karier #cv",
+     "likes": 2184,
+     "comments": 221,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "karier",
+      "cv"
+     ]
+    },
+    {
+     "caption": "Jawab \"kelemahan kamu apa?\" #interview",
+     "likes": 2730,
+     "comments": 284,
+     "timestamp": "2026-11-24T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "interview"
+     ]
+    },
+    {
+     "caption": "Gaji pertama minta berapa? #karir",
+     "likes": 3276,
+     "comments": 347,
+     "timestamp": "2026-11-20T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "karir"
+     ]
+    }
+   ]
+  },
+  {
+   "full_name": "Gilang (Contoh)",
+   "following": 500,
+   "posts_count": 400,
+   "verified": false,
+   "is_business": true,
+   "category": "Travel",
+   "private": false,
+   "links": [
+    "https://carrd.co/contoh_gilang"
+   ],
+   "related": [],
+   "source": "Data contoh",
+   "username": "contoh_traveltipsgilang",
+   "followers": 72000,
+   "biography": "Keliling Asia budget tipis ✈️",
+   "recent_posts": [
+    {
+     "caption": "Jepang 7 hari 10 juta #travel #jepang",
+     "likes": 1200,
+     "comments": 49,
+     "timestamp": "2026-11-28T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "travel",
+      "jepang"
+     ]
+    },
+    {
+     "caption": "Hunting tiket promo #traveling",
+     "likes": 1500,
+     "comments": 63,
+     "timestamp": "2026-11-08T00:00:00.000Z",
+     "url": null,
+     "hashtags": [
+      "traveling"
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "https://linktr.ee/contoh_financebyayu": {
+   "text": "Ayu YouTube TikTok Email kerja sama",
+   "urls": [
+    "https://youtube.com/@contoh",
+    "https://www.tiktok.com/@contoh"
+   ]
+  },
+  "https://lynk.id/contoh_momlifesekar": {
+   "text": "Sekar Konsultasi WA Shopee affiliate",
+   "urls": [
+    "https://wa.me/62800",
+    "https://shopee.co.id/x"
+   ]
+  },
+  "https://s.id/contoh_nadia": {
+   "text": "Nadia ebook 1000 kosakata Kelas speaking 30 hari webinar",
+   "urls": [
+    "https://mayar.id/contoh_nadia/ebook"
+   ]
+  },
+  "https://beacons.ai/contoh_zahra": {
+   "text": "Zahra shop the look endorse rate card",
+   "urls": [
+    "https://shopee.co.id/zahra"
+   ]
+  }
+ }
+}
