@@ -4,7 +4,7 @@ import { ReportSchema } from './schema.js';
 import { fetchEtsy } from './connectors/etsy.js';
 import { fetchMetaAds } from './connectors/meta.js';
 
-const MODEL = process.env.RESEARCH_MODEL || 'claude-opus-5-5';
+export const MODEL = process.env.RESEARCH_MODEL || 'claude-opus-5-5';
 const EFFORT = process.env.RESEARCH_EFFORT || 'high';
 const MAX_SEARCHES = Number(process.env.MAX_WEB_SEARCHES) || 15;
 const MAX_FETCHES = Number(process.env.MAX_WEB_FETCHES) || 8;
@@ -95,7 +95,7 @@ async function runConnectors(keyword, since, emit, signal) {
 }
 
 // Fase 1: Claude meriset dengan web search/fetch; progres dialirkan ke klien.
-async function gatherEvidence({ client, prompt, emit, signal }) {
+export async function gatherEvidence({ client, prompt, emit, signal, system = SYSTEM, maxSearches = MAX_SEARCHES, maxFetches = MAX_FETCHES }) {
   const messages = [{ role: 'user', content: prompt }];
   const sources = new Map();
   let notes = '';
@@ -108,10 +108,10 @@ async function gatherEvidence({ client, prompt, emit, signal }) {
         betas: ['server-side-fallback-2026-07-01'],
         fallbacks: 'default',
         output_config: { effort: EFFORT },
-        system: SYSTEM,
+        system,
         tools: [
-          { type: 'web_search_20260209', name: 'web_search', max_uses: MAX_SEARCHES },
-          { type: 'web_fetch_20260209', name: 'web_fetch', max_uses: MAX_FETCHES },
+          { type: 'web_search_20260209', name: 'web_search', max_uses: maxSearches },
+          { type: 'web_fetch_20260209', name: 'web_fetch', max_uses: maxFetches },
         ],
         messages,
       },
@@ -163,29 +163,33 @@ async function gatherEvidence({ client, prompt, emit, signal }) {
   return { notes, sources: [...sources].map(([url, title]) => ({ url, title })) };
 }
 
-// Fase 2: catatan bebas -> JSON tervalidasi skema. Dialirkan agar tidak terkena timeout HTTP.
-async function structureReport({ client, prompt, signal }) {
+// Panggilan structured output generik: hasil divalidasi skema zod. Dialirkan agar tidak terkena timeout HTTP.
+export async function structuredCall({ client, system, prompt, schema, signal, effort = 'medium', maxTokens = 32000 }) {
   const res = await client.messages
     .stream(
       {
         model: MODEL,
-        max_tokens: 32000,
-        system: SYSTEM,
+        max_tokens: maxTokens,
+        system,
         messages: [{ role: 'user', content: prompt }],
-        output_config: { format: zodOutputFormat(ReportSchema), effort: 'medium' },
+        output_config: { format: zodOutputFormat(schema), effort },
       },
       { signal },
     )
     .finalMessage();
-  if (res.stop_reason === 'refusal') throw new Error('Model menolak menyusun laporan ini.');
-  if (res.stop_reason === 'max_tokens') throw new Error('Laporan terpotong sebelum selesai. Coba lagi.');
+  if (res.stop_reason === 'refusal') throw new Error('Model menolak menyusun hasil ini.');
+  if (res.stop_reason === 'max_tokens') throw new Error('Hasil terpotong sebelum selesai. Coba lagi.');
   const text = res.content.find((b) => b.type === 'text')?.text ?? '';
   try {
-    return ReportSchema.parse(JSON.parse(text));
+    return schema.parse(JSON.parse(text));
   } catch {
-    throw new Error('Laporan dari model tidak sesuai format. Coba lagi.');
+    throw new Error('Hasil dari model tidak sesuai format. Coba lagi.');
   }
 }
+
+// Fase 2: catatan bebas -> JSON tervalidasi skema.
+const structureReport = ({ client, prompt, signal }) =>
+  structuredCall({ client, system: SYSTEM, prompt, schema: ReportSchema, signal });
 
 export function describeError(err) {
   if (err instanceof Anthropic.AuthenticationError) return 'ANTHROPIC_API_KEY tidak valid. Periksa file .env.';

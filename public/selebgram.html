@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riset Selebgram — Prospek kreator 20K+ tanpa produk digital</title>
+  <meta name="description" content="Temukan akun Instagram dengan 20 ribu+ followers yang belum punya produk digital, lengkap dengan niche, rekomendasi produk, kerangka landing page, dan DM penawaran.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f6b4f'/><circle cx='16' cy='13' r='5' fill='none' stroke='white' stroke-width='3'/><path d='M7 26c2-5 16-5 18 0' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/selebgram.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Riset Selebgram
+    </a>
+    <nav class="tools-nav" aria-label="Pilih tools">
+      <a href="/">Riset Produk</a>
+      <a href="/selebgram.html" aria-current="page">Riset Selebgram</a>
+    </nav>
+    <div class="sources-status" id="sourcesStatus" aria-label="Status sumber data"></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Selebgram 20K+ yang <em>belum punya produk digital</em>.</h1>
+      <p class="lede">Cari dari niche atau tempel daftar username. Tools ini membaca profil, memeriksa link bio (Linktree, lynk.id, s.id, dll.), membuang akun yang sudah jualan produk digital, lalu menyiapkan niche, ide produk, kerangka landing page, dan DM penawaran untuk tiap prospek.</p>
+
+      <form id="form" class="search" autocomplete="off">
+        <fieldset class="segmented mode" aria-label="Cara mencari">
+          <label><input type="radio" name="mode" value="keyword" checked><span>Cari dari niche</span></label>
+          <label><input type="radio" name="mode" value="list"><span>Cek daftar username</span></label>
+        </fieldset>
+
+        <div class="search-row" id="keywordRow">
+          <label class="sr-only" for="keyword">Niche atau keyword</label>
+          <input id="keyword" name="keyword" type="text" maxlength="80"
+                 placeholder="mis. resep masakan, parenting, fitness, keuangan…">
+          <button id="submit" type="submit">Cari prospek</button>
+        </div>
+
+        <div class="list-row" id="listRow" hidden>
+          <label class="sr-only" for="usernames">Daftar username</label>
+          <textarea id="usernames" name="usernames" rows="5"
+                    placeholder="@username1&#10;instagram.com/username2&#10;username3, username4"></textarea>
+          <div class="list-actions">
+            <small id="listCount">0 username</small>
+            <button type="submit">Cek akun</button>
+          </div>
+        </div>
+
+        <div class="options">
+          <label class="select">
+            <span>Min. followers</span>
+            <select id="minFollowers" name="minFollowers">
+              <option value="10000">10.000</option>
+              <option value="20000" selected>20.000</option>
+              <option value="50000">50.000</option>
+              <option value="100000">100.000</option>
+              <option value="500000">500.000</option>
+            </select>
+          </label>
+          <label class="select">
+            <span>Maks. prospek</span>
+            <select id="maxResults" name="maxResults">
+              <option>10</option>
+              <option selected>30</option>
+              <option>50</option>
+              <option>100</option>
+            </select>
+          </label>
+          <label class="select">
+            <span>Pasar</span>
+            <select id="market" name="market">
+              <option>Indonesia</option>
+              <option>Malaysia</option>
+              <option>Global</option>
+            </select>
+          </label>
+        </div>
+        <div class="options checks">
+          <label class="check"><input type="checkbox" name="inspectLinks" checked> Buka isi link bio (Linktree, lynk.id, dll.)</label>
+          <label class="check"><input type="checkbox" name="includeUnchecked"> Tampilkan juga link yang perlu dicek manual</label>
+        </div>
+
+        <details class="offer">
+          <summary>Pengaturan DM penawaran</summary>
+          <div class="offer-grid">
+            <label>Nama Anda / brand jasa
+              <input id="offerName" maxlength="80" placeholder="mis. Amir dari Studio Produk Digital">
+            </label>
+            <label>Penawaran singkat
+              <textarea id="offerService" maxlength="300" rows="2" placeholder="mis. bikin produk digital Kakak dari nol sampai siap jual, lengkap dengan landing page & sistem pembayaran — sistem bagi hasil"></textarea>
+            </label>
+          </div>
+          <p class="hint">Dipakai untuk menulis DM tiap prospek. Tersimpan di browser ini saja.</p>
+        </details>
+
+        <div class="examples" id="examples">
+          <span>Coba:</span>
+          <button type="button">resep masakan</button>
+          <button type="button">parenting</button>
+          <button type="button">fitness</button>
+          <button type="button">keuangan</button>
+          <button type="button">belajar bahasa inggris</button>
+          <button type="button" class="demo" id="demo">Lihat contoh (data fiktif)</button>
+        </div>
+      </form>
+
+      <div class="history" id="history" hidden>
+        <span>Riset terakhir:</span>
+        <div id="historyList"></div>
+      </div>
+    </section>
+
+    <section class="progress" id="progress" hidden aria-live="polite">
+      <div class="progress-head">
+        <span class="spinner" aria-hidden="true"></span>
+        <div>
+          <strong id="progressTitle">Sedang meriset…</strong>
+          <p>Biasanya 1–5 menit tergantung jumlah akun. <span id="elapsed"></span></p>
+        </div>
+        <button type="button" id="cancel" class="ghost">Batalkan</button>
+      </div>
+      <ol class="log" id="log"></ol>
+    </section>
+
+    <section class="notice error" id="error" hidden role="alert"></section>
+
+    <section class="results" id="results" hidden>
+      <div class="results-head">
+        <div>
+          <p class="eyebrow" id="resultMeta"></p>
+          <h2 id="resultTitle"></h2>
+        </div>
+        <div class="actions">
+          <button type="button" class="ghost" id="refresh">Riset ulang</button>
+          <button type="button" class="ghost" id="exportCsv">Unduh CSV</button>
+          <button type="button" class="ghost" id="exportJson">Unduh JSON</button>
+        </div>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="toolbar">
+        <div class="filter" id="leadFilter" role="tablist" aria-label="Saring status lead"></div>
+        <div class="toolbar-selects">
+          <label class="select"><span>Niche</span><select id="nicheFilter"></select></label>
+          <label class="select"><span>Urutkan</span>
+            <select id="sort">
+              <option value="score">Skor prospek</option>
+              <option value="followers">Followers</option>
+              <option value="er">Engagement</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="cards" id="cards"></div>
+
+      <div class="extras">
+        <div class="panel" id="excludedPanel">
+          <h3 id="excludedTitle">Akun yang disaring</h3>
+          <ul id="excluded"></ul>
+        </div>
+        <div class="panel caveats" id="caveatsPanel">
+          <h3>Catatan data</h3>
+          <ul id="caveats"></ul>
+        </div>
+      </div>
+
+      <p class="disclaimer">Data diambil dari profil publik. Status “tanpa produk digital” adalah hasil pemeriksaan otomatis atas bio &amp; link bio, jadi tetap cek profilnya sebelum menghubungi. Kirim DM secara personal dan wajar (jangan massal/otomatis) agar akun Anda tidak dibatasi Instagram, dan hormati kreator yang menolak.</p>
+    </section>
+  </main>
+
+  <footer>
+    Sumber data: Apify Instagram scraper / Instagram Graph API / pencarian web (sesuai yang diaktifkan). Rekomendasi oleh Claude bila ANTHROPIC_API_KEY diisi; bila tidak, memakai template per niche.
+  </footer>
+
+  <dialog id="accessDialog">
+    <form method="dialog">
+      <h3>Kode akses</h3>
+      <p>Instalasi ini dilindungi kode akses.</p>
+      <input id="accessInput" type="password" autocomplete="off" required>
+      <div class="dialog-actions">
+        <button value="cancel" class="ghost" formnovalidate>Batal</button>
+        <button value="ok">Lanjut</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="selebgram.js" type="module"></script>
+</body>
+</html>
