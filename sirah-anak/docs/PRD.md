@@ -1,6 +1,6 @@
 # PRD: Sirah Bergerak (nama sementara)
 
-Status: **DRAF, menunggu persetujuan.** Belum ada kode aplikasi.
+Status: **disetujui.** MVP Tahun Gajah sudah dibangun. Prinsip yang dipilih: paling aman, tetapi tetap menarik.
 
 ## 1. Masalah dan tujuan
 
@@ -30,7 +30,7 @@ Batas usia: 1–2 = 12–23 bulan, 2–3 = 24–35, 3–4 = 36–47, 4–5 = 48�
 
 ## 3. Kritik dan perubahan yang diusulkan
 
-1. **Kisah gajah bisa menakutkan.** Bagian kehancuran pasukan tidak cocok untuk balita. Usulan: usia 1–3 hanya mengenal gajah, burung, dan Ka'bah. Usia 3–5 mendengar "gajah tidak mau maju; Allah menjaga Ka'bah". Batu dan hukuman hanya ada di catatan orang tua. Tidak ada permainan melempar batu.
+1. **Kisah gajah bisa menakutkan.** Bagian kehancuran pasukan tidak cocok untuk balita. Usulan: usia 1–3 hanya mengenal gajah, burung, dan Ka'bah. Usia 3–5 mendengar "Allah mengirim burung; Allah menjaga Ka'bah". Adegan gajah menolak maju (TG-3) tidak dipakai karena tidak ada dalam Surah Al-Fil. Batu dan hukuman hanya ada di catatan orang tua. Tidak ada permainan melempar batu.
 2. **Kemampuan sejarah belum ada.** Anak 1–3 tahun belum memahami "dahulu kala". Targetnya mengenal kata, benda, gerak, dan rasa aman. Sirah sebagai urutan peristiwa baru masuk akal sekitar 4 tahun.
 3. **"Pilihan akhlak" jangan menjadi kuis benar-salah.** Kedua pilihan mendapat tanggapan tenang, lalu diperagakan bersama. Memilih gambar yang benar tidak membuktikan akhlak anak.
 4. **Batas per sesi belum cukup.** Tiga sesi 15 menit sudah hampir satu jam. Usulan: bawaan satu sesi per hari; sesi tambahan lewat gerbang orang tua.
@@ -48,7 +48,7 @@ Setiap sel adalah satu aktivitas inti di dunia nyata. Porsi level bergeser dari 
 
 | Tema → nilai | 1–2 th | 2–3 th | 3–4 th | 4–5 th |
 |---|---|---|---|---|
-| **Tahun Gajah** → percaya Allah menjaga | Langkah gajah di atas bantal, dipegang orang tua. **S** · MK | Jalan berat seperti gajah, lalu berhenti dan duduk. **SM** · MK, BB | Tiru gajah dan burung bergantian mengikuti kartu. **PM** · MK, BB | Bangun Ka'bah dari kardus, lalu susun 3–4 gambar kisah. **K** · MH, BB |
+| **Tahun Gajah** → percaya Allah menjaga | Langkah gajah di atas bantal, dipegang orang tua. **S** · MK | Jalan berat seperti gajah, lalu berhenti dan duduk. **SM** · MK, BB | Tiru gajah dan burung bergantian mengikuti kartu. **PM** · MK, BB | Susun kardus seperti Ka'bah, lalu susun 3–4 gambar kisah. **K** · MH, BB |
 | **Bani Sa'ad** → bersyukur | Meraba kain halus, kasar, dan daun. **S** · MH, BB | Merangkak masuk "tenda" selimut. **SM** · MK | Cocokkan benda alam dengan gambarnya. **PM** · MH | Ceritakan tiga hal yang disyukuri dari jalan pagi. **K** · BB, SK |
 | **Menggembala kambing** → sabar dan lembut | Merangkak bersama sambil mengembik. **S** · MK, BB | Menggiring bola pelan ke "kandang". **SM** · MK | Kelompokkan kambing kertas besar dan kecil. **PM** · MH | Menggiring melewati rintangan dengan giliran dan aturan. **K** · MK, SK |
 | **Al-Amin** → jujur dan amanah | Memasukkan dan mengeluarkan benda besar dari kotak. **S** · MH, SK | Mengantar satu barang kepada anggota keluarga. **SM** · MK, SK | Mencocokkan barang dengan pemiliknya. **PM** · MH, SK | Bermain peran menemukan dan mengembalikan barang. **K** · BB, SK |
@@ -65,7 +65,7 @@ Kisah hanya dibawakan narator orang tua. Anak **tidak memerankan** Nabi, keluarg
 | 1–2 | 4 kartu orang tua | langkah gajah di bantal; belalai menyentuh kain; dorong kardus; ayunan pelan dan kata "gajah" |
 | 2–3 | Sentuh gajah: jalan, berhenti, duduk; sentuh burung: terbang | 3 misi: jalan berat, sayap burung, cari benda besar |
 | 3–4 | Cocokkan 3 pasang; urutkan 3 ukuran; tiru gerak | 3 misi: rute gajah–burung, belalai memungut kain, menara kardus |
-| 4–5 | Cerita 4 adegan; urutkan; satu pilihan sikap saat merasa takut | 3 misi: bangun Ka'bah, ceritakan kembali, bantu yang sedang takut |
+| 4–5 | Cerita 4 adegan; urutkan; satu pilihan sikap saat merasa takut | 3 misi: susun kardus seperti Ka'bah, ceritakan kembali, bantu yang sedang takut |
 
 Setiap aktivitas di JSON memuat: `id, tema, usia, level, aspek, kemampuan, alat, durasi, langkah_ortu, lebih_mudah, lebih_menantang, keamanan, tanda_berhenti, id_sumber, status_verifikasi`.
 

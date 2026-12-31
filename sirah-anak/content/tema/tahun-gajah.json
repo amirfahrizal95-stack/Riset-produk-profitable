@@ -1,0 +1,195 @@
+{
+  "id": "tahun-gajah",
+  "judul": "Tahun Gajah",
+  "nilai": "Percaya Allah menjaga",
+  "status_verifikasi": "BELUM DIVERIFIKASI USTADZ",
+  "catatan_ortu": "Kisah ini berakhir dengan kekalahan pasukan bergajah. Bagian batu dan hukuman sengaja tidak ditampilkan karena dapat menakutkan balita. Bila anak bertanya, jawab singkat: “Allah menggagalkan rencana mereka.”",
+  "klaim": [
+    { "id": "TG-1", "teks": "Allah menggagalkan tipu daya pasukan bergajah dan mengirim burung yang berbondong-bondong.", "rujukan": "Al-Qur'an, Surah Al-Fil" },
+    { "id": "TG-2", "teks": "Pasukan itu hendak merusak Ka'bah.", "rujukan": "Tafsir Surah Al-Fil; Sirah Ibnu Hisyam" },
+    { "id": "TG-4", "teks": "Nabi Muhammad ﷺ lahir pada Tahun Gajah.", "rujukan": "Kitab sirah dan hadis; tanggal lahir tidak dicantumkan karena diperselisihkan" }
+  ],
+  "usia": {
+    "1-2": {
+      "label": "1–2 tahun",
+      "ringkas": "Kartu untuk orang tua. Anak tidak melihat layar.",
+      "mode": "kartu",
+      "misi": [
+        {
+          "id": "tg-12-langkah", "judul": "Langkah gajah", "gambar": "gajah", "level": "S", "aspek": ["MK", "BB"], "durasi": "3–5 menit",
+          "kemampuan": "Merasakan pijakan, menguatkan kaki, dan menjaga keseimbangan dengan bantuan.",
+          "alat": ["2–3 bantal pipih", "Lantai yang tidak licin"],
+          "langkah_ortu": ["Susun bantal berjajar dan lepas kaus kaki anak.", "Pegang badan atau kedua tangan anak, setinggi dadanya.", "Melangkah pelan bersama sambil berkata, “Gajah… pelan… pelan.”", "Berhenti. Tunggu beberapa detik sampai anak menoleh, bersuara, atau bergerak."],
+          "lebih_mudah": "Anak duduk di pangkuan dan kakinya menekan satu bantal.",
+          "lebih_menantang": "Anak yang sudah berjalan mantap melangkahi satu bantal sambil dipegang.",
+          "keamanan": ["Jauhkan dari sudut meja dan tangga.", "Selalu dalam jangkauan tangan.", "Bereskan bantal setelah bermain. Jangan tinggalkan di dekat anak yang tidur."],
+          "tanda_berhenti": "Menangis, menghindar, limbung, atau tampak lelah.", "id_sumber": []
+        },
+        {
+          "id": "tg-12-belalai", "judul": "Belalai menyentuh kain", "gambar": "gajah", "level": "S", "aspek": ["MH", "BB"], "durasi": "3–5 menit",
+          "kemampuan": "Mengenal rasa halus dan kasar, meraih, dan mendengar kata baru.",
+          "alat": ["Kain halus", "Handuk", "Kaus kaki bersih untuk tangan orang tua"],
+          "langkah_ortu": ["Pakai kaus kaki di lenganmu sebagai belalai.", "Sentuhkan belalai ke kain, lalu ke tanganmu sendiri lebih dulu.", "Tawarkan ke tangan anak. Biarkan anak yang mendekat.", "Sebutkan rasanya: “Halus.” “Kasar.”"],
+          "lebih_mudah": "Pakai satu kain saja.",
+          "lebih_menantang": "Sembunyikan sebagian kain dan biarkan anak menariknya.",
+          "keamanan": ["Pakai kain besar tanpa kancing, tali, atau hiasan lepas.", "Jangan menutup wajah anak.", "Jangan memaksa anak menyentuh."],
+          "tanda_berhenti": "Menarik tangan, memalingkan wajah, atau rewel.", "id_sumber": []
+        },
+        {
+          "id": "tg-12-dorong", "judul": "Gajah mendorong kardus", "gambar": "kardus", "level": "SM", "aspek": ["MK"], "durasi": "3–5 menit",
+          "kemampuan": "Mendorong dengan tangan dan badan, serta mengatur tenaga.",
+          "alat": ["Kardus besar, isi sedikit buku supaya stabil"],
+          "langkah_ortu": ["Lipat atau rekatkan tepi kardus yang tajam.", "Berlutut di samping anak dan contohkan mendorong.", "Dorong bersama sejauh dua atau tiga langkah.", "Berhenti dan ucapkan, “Berat, ya. Terima kasih sudah membantu.”"],
+          "lebih_mudah": "Anak mendorong sambil duduk atau berlutut.",
+          "lebih_menantang": "Tambah satu buku lagi, selama anak masih mudah mendorong.",
+          "keamanan": ["Lepas staples dan plastik pembungkus.", "Pastikan jalur kosong dan jauh dari tangga.", "Jangan biarkan anak memanjat kardus."],
+          "tanda_berhenti": "Mengejan kuat, terjatuh berulang, atau kesal.", "id_sumber": []
+        },
+        {
+          "id": "tg-12-ayun", "judul": "Ayunan tenang", "gambar": "bintang", "level": "S", "aspek": ["SK", "BB"], "durasi": "2–4 menit",
+          "kemampuan": "Merasakan ayunan pelan, menenangkan diri, dan merasa aman.",
+          "alat": ["Pelukan orang tua"],
+          "langkah_ortu": ["Duduk dan pangku anak menghadapmu atau bersandar di dadamu.", "Ayun badanmu pelan ke kiri dan kanan.", "Baca Surah Al-Fil dengan suara lembut bila hafal, atau ucapkan “Allah menjaga kita.”", "Berhenti dan peluk sebentar."],
+          "lebih_mudah": "Peluk tanpa mengayun.",
+          "lebih_menantang": "Jeda ayunan dan tunggu anak memberi tanda ingin lanjut.",
+          "keamanan": ["Ayun pelan sambil duduk.", "Jangan mengguncang, melempar, atau memutar anak.", "Topang kepala dan punggung anak."],
+          "tanda_berhenti": "Pucat, mual, menegang, atau ingin turun.", "id_sumber": ["TG-1"]
+        }
+      ]
+    },
+    "2-3": {
+      "label": "2–3 tahun",
+      "ringkas": "Sentuh gajah dan burung, lalu bermain di lantai.",
+      "mode": "sesi",
+      "durasi": { "min": 3, "maks": 5, "bawaan": 4 },
+      "layar": [
+        { "id": "tg-23-gajah", "jenis": "sentuh", "objek": "gajah", "ulang": 3, "level": "SM", "aspek": ["BB"], "naskah": "Ini gajah. Sentuh gajahnya. Gajah berjalan… berhenti… lalu duduk.", "id_sumber": [] },
+        { "id": "tg-23-burung", "jenis": "sentuh", "objek": "burung", "ulang": 3, "level": "SM", "aspek": ["BB"], "naskah": "Ini burung. Sentuh burungnya. Burung terbang! Allah menciptakan burung.", "id_sumber": [] },
+        { "id": "tg-23-kabah", "jenis": "cerita", "adegan": "kabah", "level": "K", "aspek": ["BB"], "naskah": "Ini Ka'bah, di kota Makkah. Allah menjaga Ka'bah. Allah juga menjaga kita.", "id_sumber": ["TG-1"] }
+      ],
+      "misi": [
+        {
+          "id": "tg-23-m-jalan", "judul": "Jalan, berhenti, duduk", "gambar": "gajah", "level": "SM", "aspek": ["MK", "BB"], "durasi": "8–10 menit",
+          "kemampuan": "Mengatur gerak badan, mengikuti satu perintah, dan menahan diri sejenak.",
+          "alat": ["Ruang kosong sekitar 2 × 2 meter"],
+          "langkah_ortu": ["Berjalan berat bersama: “Dum… dum… dum.”", "Ucapkan “berhenti”, lalu membeku bersama.", "Ucapkan “duduk”, lalu duduk pelan.", "Biarkan anak bergantian memberi perintah."],
+          "lebih_mudah": "Pakai dua perintah saja: jalan dan berhenti.",
+          "lebih_menantang": "Ubah tempo: gajah pelan, gajah agak cepat.",
+          "keamanan": ["Singkirkan mainan kecil dan karpet yang licin.", "Bermain tanpa kaus kaki di lantai licin."],
+          "tanda_berhenti": "Menabrak berulang, sulit tenang, atau meminta selesai.", "id_sumber": []
+        },
+        {
+          "id": "tg-23-m-sayap", "judul": "Sayap burung", "gambar": "burung", "level": "SM", "aspek": ["MK", "BB"], "durasi": "5–8 menit",
+          "kemampuan": "Menggerakkan dua lengan bersama dan mengenal kata naik dan turun.",
+          "alat": ["Selendang ringan, boleh tanpa alat"],
+          "langkah_ortu": ["Rentangkan tangan bersama seperti sayap.", "Kepakkan pelan sambil berkata “naik… turun.”", "Berjalan mengelilingi bantal sebagai sarang.", "Hinggap: jongkok, lalu istirahat."],
+          "lebih_mudah": "Lakukan sambil duduk berhadapan.",
+          "lebih_menantang": "Hinggap dengan satu kaki terangkat sebentar sambil dipegang.",
+          "keamanan": ["Selendang dipegang di tangan, jangan diikat di leher.", "Tidak melompat dari kursi atau kasur."],
+          "tanda_berhenti": "Pusing, terjatuh, atau kehilangan minat.", "id_sumber": []
+        },
+        {
+          "id": "tg-23-m-besar", "judul": "Cari yang besar", "gambar": "kardus", "level": "PM", "aspek": ["BB", "MH", "SK"], "durasi": "5–8 menit",
+          "kemampuan": "Membedakan besar dan kecil, serta mengantar benda.",
+          "alat": ["3 pasang benda besar dan kecil, misalnya sendok, mangkuk plastik, dan bola"],
+          "langkah_ortu": ["Tunjukkan satu pasang: “Besar seperti gajah. Kecil.”", "Letakkan pasangan benda di lantai.", "Minta anak membawa yang besar.", "Ucapkan terima kasih, lalu kembalikan bersama."],
+          "lebih_mudah": "Pakai satu pasang dengan beda ukuran yang jelas.",
+          "lebih_menantang": "Minta “yang besar”, lalu “yang kecil”.",
+          "keamanan": ["Semua benda harus lebih besar dari kepalan tangan anak.", "Jangan pakai manik, beras, kerikil, atau kancing."],
+          "tanda_berhenti": "Melempar benda atau tampak bosan.", "id_sumber": []
+        }
+      ]
+    },
+    "3-4": {
+      "label": "3–4 tahun",
+      "ringkas": "Cocokkan, urutkan, dan tiru gerak.",
+      "mode": "sesi",
+      "durasi": { "min": 5, "maks": 10, "bawaan": 7 },
+      "layar": [
+        { "id": "tg-34-cerita", "jenis": "cerita", "adegan": "gajah-datang", "level": "K", "aspek": ["BB"], "naskah": "Dahulu ada pasukan bergajah datang ke Makkah. Mereka ingin merusak Ka'bah. Allah menjaga Ka'bah.", "id_sumber": ["TG-1", "TG-2"] },
+        { "id": "tg-34-cocok", "jenis": "cocokkan", "ronde": [["gajah", "burung"], ["burung", "gajah", "bintang"], ["bintang", "burung", "gajah"]], "level": "PM", "aspek": ["MH"], "naskah": "Lihat gambar di atas. Mana yang sama? Seret atau ketuk gambarnya.", "id_sumber": [] },
+        { "id": "tg-34-ukuran", "jenis": "urutkan", "kartu": ["gajah:kecil", "gajah:sedang", "gajah:besar"], "level": "PM", "aspek": ["MH"], "naskah": "Ayo susun gajah dari yang paling kecil sampai yang paling besar.", "id_sumber": [] },
+        { "id": "tg-34-tiru-gajah", "jenis": "tiru", "objek": "gajah", "level": "SM", "aspek": ["MK"], "naskah": "Berdiri, yuk! Kita berjalan berat seperti gajah.", "id_sumber": [] },
+        { "id": "tg-34-tiru-burung", "jenis": "tiru", "objek": "burung", "level": "SM", "aspek": ["MK"], "naskah": "Sekarang rentangkan tangan. Kita terbang seperti burung.", "id_sumber": [] }
+      ],
+      "misi": [
+        {
+          "id": "tg-34-m-rute", "judul": "Rute gajah dan burung", "gambar": "gajah", "level": "PM", "aspek": ["MK", "BB"], "durasi": "10–15 menit",
+          "kemampuan": "Berganti gerak sesuai tanda dan merencanakan langkah.",
+          "alat": ["4 lembar kertas", "Spidol", "Bantal"],
+          "langkah_ortu": ["Gambar telapak besar untuk gajah dan sayap untuk burung.", "Sebar kertas di lantai sebagai pos dan rekatkan.", "Di pos gajah berjalan berat. Di pos burung kepakkan tangan.", "Biarkan anak menyusun rute berikutnya untukmu."],
+          "lebih_mudah": "Pakai dua pos saja.",
+          "lebih_menantang": "Tambah pos ketiga: berdiri satu kaki sambil berpegangan.",
+          "keamanan": ["Rekatkan kertas supaya tidak licin.", "Beri jarak satu langkah besar dari perabot."],
+          "tanda_berhenti": "Lelah, tersandung berulang, atau meminta selesai.", "id_sumber": []
+        },
+        {
+          "id": "tg-34-m-belalai", "judul": "Belalai memungut kain", "gambar": "gajah", "level": "PM", "aspek": ["MH", "SK"], "durasi": "8–10 menit",
+          "kemampuan": "Menyilang garis tengah tubuh, menjepit, dan memilah warna.",
+          "alat": ["6 kain atau kaus kaki", "2 keranjang"],
+          "langkah_ortu": ["Satukan kedua tangan menjadi belalai.", "Pungut kain dari sisi kiri dan bawa ke keranjang kanan.", "Pilah menurut warna atau pasangan.", "Lipat bersama sebagai penutup."],
+          "lebih_mudah": "Pakai satu tangan dan satu keranjang.",
+          "lebih_menantang": "Jepit kain dengan jepitan besar.",
+          "keamanan": ["Hindari jepitan kecil dan benda tajam.", "Duduk atau jongkok, jangan membungkuk lama."],
+          "tanda_berhenti": "Tangan lelah atau mulai frustrasi.", "id_sumber": []
+        },
+        {
+          "id": "tg-34-m-menara", "judul": "Menara kardus", "gambar": "kardus", "level": "PM", "aspek": ["MH", "MK", "SK"], "durasi": "10 menit",
+          "kemampuan": "Menumpuk, menjaga keseimbangan benda, dan bergiliran.",
+          "alat": ["5–8 kardus ringan atau kotak tisu"],
+          "langkah_ortu": ["Minta anak memilih kotak paling besar untuk dasar.", "Susun bergantian: anak satu, kamu satu.", "Bila jatuh, ucapkan “kita coba lagi”.", "Bereskan bersama."],
+          "lebih_mudah": "Pakai tiga kotak.",
+          "lebih_menantang": "Tiru pola susunan yang kamu buat.",
+          "keamanan": ["Pakai kotak kosong dan ringan.", "Tinggi menara tidak melebihi dada anak."],
+          "tanda_berhenti": "Marah saat jatuh dan sulit ditenangkan.", "id_sumber": []
+        }
+      ]
+    },
+    "4-5": {
+      "label": "4–5 tahun",
+      "ringkas": "Dengar cerita, susun urutan, dan pilih sikap.",
+      "mode": "sesi",
+      "durasi": { "min": 10, "maks": 15, "bawaan": 10 },
+      "layar": [
+        { "id": "tg-45-c1", "jenis": "cerita", "adegan": "kabah", "level": "K", "aspek": ["BB"], "naskah": "Di kota Makkah ada Ka'bah.", "id_sumber": [] },
+        { "id": "tg-45-c2", "jenis": "cerita", "adegan": "gajah-datang", "level": "K", "aspek": ["BB"], "naskah": "Suatu ketika, datang pasukan bergajah. Mereka ingin merusak Ka'bah.", "id_sumber": ["TG-1", "TG-2"] },
+        { "id": "tg-45-c3", "jenis": "cerita", "adegan": "burung-datang", "level": "K", "aspek": ["BB"], "naskah": "Allah mengirim burung yang berbondong-bondong.", "id_sumber": ["TG-1"] },
+        { "id": "tg-45-c4", "jenis": "cerita", "adegan": "kabah-malam", "level": "K", "aspek": ["BB"], "naskah": "Rencana mereka gagal. Allah menjaga Ka'bah. Tahun itu disebut Tahun Gajah. Pada tahun itulah Nabi Muhammad ﷺ lahir.", "id_sumber": ["TG-1", "TG-4"] },
+        { "id": "tg-45-urut", "jenis": "urutkan", "kartu": ["adegan:kabah", "adegan:gajah-datang", "adegan:burung-datang", "adegan:kabah-malam"], "level": "K", "aspek": ["BB", "MH"], "naskah": "Apa yang terjadi lebih dulu? Susun gambarnya sambil bercerita.", "id_sumber": ["TG-1"] },
+        { "id": "tg-45-pilih", "jenis": "pilihan", "level": "K", "aspek": ["SK", "BB"], "naskah": "Ini bukan bagian kisah tadi. Gajah kecil takut mendengar hujan. Ia bisa mendekat ke gajah besar, atau menarik napas pelan. Kamu mau yang mana? Kita juga bisa berdoa kepada Allah.", "id_sumber": [] }
+      ],
+      "misi": [
+        {
+          "id": "tg-45-m-kabah", "judul": "Susun kardus seperti Ka'bah", "gambar": "kabah", "level": "K", "aspek": ["MH", "BB"], "durasi": "15–20 menit",
+          "kemampuan": "Merencanakan, menggunting atau merobek, menempel, dan bercerita.",
+          "alat": ["1 kardus", "Kertas hitam dan kuning", "Lem kertas", "Gunting anak"],
+          "langkah_ortu": ["Tanyakan, “Bentuknya seperti apa? Apa dulu yang kita kerjakan?”", "Tempel kertas hitam pada sisi kardus.", "Tambahkan pita kuning di bagian atas.", "Letakkan di tempat yang baik. Ajarkan bahwa kita memuliakan Ka'bah."],
+          "lebih_mudah": "Orang tua memotong, anak menempel.",
+          "lebih_menantang": "Anak mengukur sendiri kertas yang diperlukan.",
+          "keamanan": ["Dampingi selama gunting dipakai, lalu simpan.", "Pakai lem kertas yang tidak beracun.", "Karya ini tidak diinjak, ditendang, atau dirobohkan."],
+          "tanda_berhenti": "Lelah atau frustrasi. Lanjutkan besok tidak apa-apa.", "id_sumber": []
+        },
+        {
+          "id": "tg-45-m-cerita", "judul": "Ceritakan kembali", "gambar": "burung", "level": "K", "aspek": ["BB", "SK"], "durasi": "10 menit",
+          "kemampuan": "Menyusun kalimat dan mengingat urutan awal, tengah, dan akhir.",
+          "alat": ["4 lembar kertas", "Krayon"],
+          "langkah_ortu": ["Minta anak menggambar benda atau hewan dari cerita: Ka'bah, gajah, burung.", "Susun kertas di lantai.", "Berjalan dari gambar ke gambar sambil anak bercerita.", "Dengarkan sampai selesai, lalu luruskan dengan lembut bila keliru."],
+          "lebih_mudah": "Pakai dua gambar: awal dan akhir.",
+          "lebih_menantang": "Tanyakan, “Apa yang membuatmu merasa dijaga Allah?”",
+          "keamanan": ["Rekatkan kertas supaya tidak licin.", "Jangan memerankan atau menggambar Nabi ﷺ."],
+          "tanda_berhenti": "Anak diam atau berpindah minat. Tidak perlu dipaksa bercerita.", "id_sumber": ["TG-1"]
+        },
+        {
+          "id": "tg-45-m-tenang", "judul": "Pos tenang", "gambar": "bintang", "level": "K", "aspek": ["SK", "BB"], "durasi": "10 menit",
+          "kemampuan": "Menamai perasaan, menenangkan diri, dan meminta bantuan.",
+          "alat": ["Selimut", "Bantal", "Boneka hewan"],
+          "langkah_ortu": ["Buat sudut nyaman bersama.", "Ceritakan bahwa boneka hewan sedang takut suara hujan.", "Tanyakan, “Apa yang bisa kita lakukan untuknya?”", "Coba bersama: berpelukan, bernapas pelan, dan berdoa."],
+          "lebih_mudah": "Orang tua memberi dua pilihan bantuan.",
+          "lebih_menantang": "Anak menceritakan saat ia pernah merasa takut.",
+          "keamanan": ["Jangan menutup kepala dengan selimut.", "Jangan menakut-nakuti anak untuk berlatih."],
+          "tanda_berhenti": "Anak tampak cemas. Peluk dan ganti kegiatan.", "id_sumber": []
+        }
+      ]
+    }
+  }
+}
